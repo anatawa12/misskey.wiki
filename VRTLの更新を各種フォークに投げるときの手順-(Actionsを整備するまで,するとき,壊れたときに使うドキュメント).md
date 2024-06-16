@@ -14,6 +14,12 @@
 5. PR作成
 
 ## Squish Mergeするフォークの場合
+
+対象サーバー
+
+- [めうる.み](https://mewl.me/) ([source](https://github.com/m-hayabusa/misskey/tree/mewlme_v13))
+- [バーチャルケモミミ！](https://virtualkemomimi.net/) (めうる.みと共通)
+
 1. 前回のsquishマージコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
 2. 前回のマージするときの`anatawa12/vmimi-relay-timeline/generic` ブランチのコミットを `git merge` する。この際に常にHEADを使う
 2. `git merge anatawa12/vmimi-relay-timeline/generic`をする
@@ -23,8 +29,6 @@
 
 ## Uncategorlized forks
 
-- [めうる.み](https://mewl.me/) ([source](https://github.com/m-hayabusa/misskey/tree/mewlme_v13))
-- [バーチャルケモミミ！](https://virtualkemomimi.net/) (めうる.みと共通)
 - [Resonite.love](https://misskey.resonite.love/) ([source](https://github.com/resonite-love/misskey))
 
 ## PRのテンプレート
