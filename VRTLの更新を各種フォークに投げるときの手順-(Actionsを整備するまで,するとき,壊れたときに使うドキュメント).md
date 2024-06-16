@@ -21,7 +21,7 @@
 - [バーチャルケモミミ！](https://virtualkemomimi.net/) (めうる.みと共通)
 
 1. 前回のsquishマージコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
-2. 前回のマージするときの`anatawa12/vmimi-relay-timeline/generic` ブランチのコミットを `git merge` する。この際に常にHEADを使う
+2. 前回のマージするときの`anatawa12/vmimi-relay-timeline/generic` ブランチのコミットを `git merge -s ours <hash>` する。この際に常にHEADを使う
 2. `git merge anatawa12/vmimi-relay-timeline/generic`をする
 3. (if needed) コンフリクト解消
 4. git push
