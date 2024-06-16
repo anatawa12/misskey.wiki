@@ -8,7 +8,7 @@ nirila buisoとか
 3. (if needed) changelogの内容を転記
    この際、`fix`は`Fix`、`chore`/`feat`は`Enhance`で行う。なお順番は`Enhance`がさき`Fix`があと
 4. git push
-5. PR作成
+5. PR (`upgrade vmimi relay timeline`)作成
 
 ## Squish Mergeするフォークの場合
 1. 前回のsquishマージコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
