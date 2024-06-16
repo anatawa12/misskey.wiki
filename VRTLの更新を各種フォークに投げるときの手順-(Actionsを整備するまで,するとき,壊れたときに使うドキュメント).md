@@ -6,6 +6,7 @@ nirila buisoとか
 2. `git merge anatawa12/vmimi-relay-timeline/generic`をする
 3. (if needed) コンフリクト解消
 3. (if needed) changelogの内容を転記
+   この際、`fix`は`Fix` `chore`は`Enhance` `feat`は`Feat`で行う
 4. git push
 5. PR作成
 
