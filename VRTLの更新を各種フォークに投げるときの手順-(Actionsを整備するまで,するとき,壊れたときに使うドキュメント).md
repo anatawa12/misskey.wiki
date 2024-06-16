@@ -2,8 +2,8 @@
 
 対象サーバー
 
-- [にりらみすきー部](https://misskey.niri.la/) ([source](https://github.com/niri-la/misskey.niri.la/)) (VRTL本家)
-- [ぶいちゃ.social](https://buicha.social/) ([source](https://github.com/i544c-me/buicha-social-misskey))
+- [にりらみすきー部](https://misskey.niri.la/) ([source](https://github.com/niri-la/misskey.niri.la/)) (nirila) (VRTL本家)
+- [ぶいちゃ.social](https://buicha.social/) ([source](https://github.com/i544c-me/buicha-social-misskey)) (buiso)
 
 1. 各種マージ済フォークの`develop`相当のコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
 2. `git merge anatawa12/vmimi-relay-timeline/generic`をする
@@ -17,7 +17,7 @@
 
 対象サーバー
 
-- [めうる.み](https://mewl.me/) ([source](https://github.com/m-hayabusa/misskey/tree/mewlme_v13))
+- [めうる.み](https://mewl.me/) ([source](https://github.com/m-hayabusa/misskey/tree/mewlme_v13)) (mewlme)
 - [バーチャルケモミミ！](https://virtualkemomimi.net/) (めうる.みと共通)
 
 1. 前回のsquishマージコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
