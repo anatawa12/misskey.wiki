@@ -4,6 +4,6 @@
 2. `package.json` `misskey-js/package.json` を更新する
 3. `CHANGELOG-VRTL.md` にバージョンマーカーを追記する
 4. PRを作成
-5. CIが通ったのを確認して merge
+5. CIが通ったのを確認して squish merge
 6. `v2024.X.X-vrtl.X` の形式で tag を作成する
 7. 必要に応じて各種フォークにも投げる
