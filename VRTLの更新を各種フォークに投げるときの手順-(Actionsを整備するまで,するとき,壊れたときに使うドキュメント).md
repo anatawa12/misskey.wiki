@@ -4,6 +4,7 @@
 
 - [にりらみすきー部](https://misskey.niri.la/) ([source](https://github.com/niri-la/misskey.niri.la/)) (nirila, with changelog) (VRTL本家)
 - [ぶいちゃ.social](https://buicha.social/) ([source](https://github.com/i544c-me/buicha-social-misskey)) (buiso, no changelog)
+- [Resonite.love](https://misskey.resonite.love/) ([source](https://github.com/resonite-love/misskey))
 
 1. 各種マージ済フォークの`develop`相当のコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
 2. `git merge anatawa12/vmimi-relay-timeline/generic`をする
@@ -27,10 +28,6 @@
 3. (if needed) コンフリクト解消
 4. git push
 5. PR作成
-
-## Uncategorlized forks
-
-- [Resonite.love](https://misskey.resonite.love/) ([source](https://github.com/resonite-love/misskey))
 
 ## PRのテンプレート
 
