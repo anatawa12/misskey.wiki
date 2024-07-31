@@ -5,6 +5,10 @@
 6. `vmimi-relay-timeline/merge-generic` を `/generic` をベースに作る
 7. `vmimi-relay-timeline/releases`をマージ
 8. PR作成 to `vmimi-relay-timeline/releases`
+2. `package.json` `misskey-js/package.json` を更新する
+3. `CHANGELOG-VRTL.md` にバージョンマーカーを追記する
 5. CIが通ったのを確認して通常 merge
+6. `v2024.X.X-vrtl.X` の形式で tag を作成する
+7. 必要に応じて各種フォークにも投げる
 
 リリースや各フォークに投げる
