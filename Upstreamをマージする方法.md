@@ -3,7 +3,7 @@
 4. PRを作成
 5. CIが通ったのを確認して通常 merge
 6. `vmimi-relay-timeline/merge-generic` を `/generic` をベースに作る
-7. `vmimi-relay-timeline/releases`をマージ
+7. `vmimi-relay-timeline/releases`をマージ この時点ではバージョン名はupstremにする
 8. PR作成 to `vmimi-relay-timeline/releases`
 2. `package.json` `misskey-js/package.json` を更新する
 3. `CHANGELOG-VRTL.md` にバージョンマーカーを追記する
