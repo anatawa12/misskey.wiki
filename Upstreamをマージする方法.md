@@ -27,6 +27,7 @@ git branch -f vmimi-relay-timeline/merge-generic anatawa12/vmimi-relay-timeline/
 git switch vmimi-relay-timeline/merge-generic
 git merge anatawa12/vmimi-relay-timeline/releases
 # expecting conflict
+git push -u anatawa12 vmimi-relay-timeline/merge-generic
 ```
 
 リリースや各フォークに投げる
