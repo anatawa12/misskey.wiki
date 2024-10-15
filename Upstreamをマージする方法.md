@@ -14,11 +14,19 @@
 
 ```
 VERSION=XXXX.X.X
-echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/generic...anatawa12:misskey:vmimi-relay-timeline/merge-${VERSION}?expand=1&title=Merge%20${VERSION}"
 git fetch --all
 git branch vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/generic
 git switch vmimi-relay-timeline/merge-$VERSION
 git merge $VERSION
+# might be conflict
+git push -u anatawa12 vmimi-relay-timeline/merge-$VERSION
+echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/generic...anatawa12:misskey:vmimi-relay-timeline/merge-${VERSION}?expand=1&title=Merge%20${VERSION}"
+# manual PR process here
+git fetch --all
+git branch -f vmimi-relay-timeline/merge-generic anatawa12/vmimi-relay-timeline/generic
+git switch vmimi-relay-timeline/merge-generic
+git merge anatawa12/vmimi-relay-timeline/releases
+# expecting conflict
 ```
 
 リリースや各フォークに投げる
