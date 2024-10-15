@@ -14,6 +14,7 @@
 
 ```
 VERSION=XXXX.X.X
+echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/generic...anatawa12:misskey:vmimi-relay-timeline/merge-${VERSION}?expand=1&title=Merge%20${VERSION}"
 git fetch --all
 git branch vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/generic
 git switch vmimi-relay-timeline/merge-$VERSION
