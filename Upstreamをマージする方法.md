@@ -28,6 +28,7 @@ git switch vmimi-relay-timeline/merge-generic
 git merge anatawa12/vmimi-relay-timeline/releases
 # expecting conflict
 git push -u anatawa12 vmimi-relay-timeline/merge-generic
+echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/releases...anatawa12:misskey:vmimi-relay-timeline/merge-generic?expand=1&title=Merge%20${VERSION}%20(releases)"
 ```
 
 リリースや各フォークに投げる
