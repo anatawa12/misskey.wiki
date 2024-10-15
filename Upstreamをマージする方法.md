@@ -1,4 +1,4 @@
-1. `vmimi-relay-timeline/generic` をベースに `vmimi-relay-timeline/merge-XXXX.X.X`ブランチを生やす
+1. `vmimi-relay-timeline/generic` をベースに `vmimi-relay-timeline/merge-$VERSION`ブランチを生やす
 2. upstream tagをマージ
 4. PRを作成
 5. CIが通ったのを確認して通常 merge
@@ -11,5 +11,13 @@
 5. CIが通ったのを確認してsquish merge
 6. `v2024.X.X-vrtl.X` の形式で tag を作成する
 7. 必要に応じて各種フォークにも投げる
+
+```
+VERSION=XXXX.X.X
+git fetch --all
+git branch vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/generic
+git switch vmimi-relay-timeline/merge-$VERSION
+git merge $VERSION
+```
 
 リリースや各フォークに投げる
