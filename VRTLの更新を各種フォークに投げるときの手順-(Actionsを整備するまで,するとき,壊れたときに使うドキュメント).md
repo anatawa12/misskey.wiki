@@ -5,6 +5,8 @@
 - [にりらみすきー部](https://misskey.niri.la/) ([source](https://github.com/niri-la/misskey.niri.la/)) (nirila, with changelog) (VRTL本家)
 - [ぶいちゃ.social](https://buicha.social/) ([source](https://github.com/i544c-me/buicha-social-misskey)) (buiso, no changelog)
 - [Resonite.love](https://misskey.resonite.love/) ([source](https://github.com/resonite-love/misskey/tree/resonite-master)) (resonite, no changelog)
+- [めうる.み](https://mewl.me/) ([source](https://github.com/m-hayabusa/misskey/tree/mewlme_v13)) (mewlme, no changelog)
+- [バーチャルケモミミ！](https://virtualkemomimi.net/) (めうる.みと共通)
 
 1. 各種マージ済フォークの`develop`相当のコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
 2. `git merge anatawa12/vmimi-relay-timeline/releases`をする
@@ -20,7 +22,7 @@ push-to-vrtl.shってファイルでローカルにもあるはず
 #!/bin/bash
 
 VERSION=v2025.1.0-vrtl.2
-REMOTE=buiso
+REMOTE=m-hayabusa
 
 case "$REMOTE" in
 	niri-la)
@@ -31,6 +33,9 @@ case "$REMOTE" in
 		;;
 	resonite)
 		REMOTE_DEV=resonite-master
+		;;
+	m-hayabusa)
+		REMOTE_DEV=mewlme_v13
 		;;
 	*)
 		echo "Unknown remote: $REMOTE"
@@ -57,18 +62,19 @@ while [ -f '.git/MERGE_HEAD' ]; do
   read -r ignored
 done
 
-git push -u anatawa12 HEAD
+git push --force -u anatawa12 HEAD
 
 echo ""
 echo "Open following link to continue on github"
 echo "templete for PR message:"
 echo "Vmimi Relay Timelineを更新します"
 echo ""
-echo "主な変更点は`CHANGELOG-VRTL.md`を参照してください。"
+echo '主な変更点は`CHANGELOG-VRTL.md`を参照してください。'
 echo ""
 echo "${REMOTE_REPO}/compare/${REMOTE_DEV}...anatawa12:misskey:${MERGE_BRANCH}?expand=1&title=Merge%20${VERSION}"
 ```
 
+<!--
 ## Squish Mergeするフォークの場合
 
 対象サーバー
@@ -83,6 +89,7 @@ echo "${REMOTE_REPO}/compare/${REMOTE_DEV}...anatawa12:misskey:${MERGE_BRANCH}?e
 3. (if needed) コンフリクト解消
 4. git push
 5. PR作成
+-->
 
 ## PRのテンプレート
 
