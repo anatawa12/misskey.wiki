@@ -14,6 +14,53 @@
 4. git push
 5. PR作成
 
+push-to-vrtl.shってファイルでローカルにもあるはず
+
+```sh
+#!/bin/bash
+
+VERSION=v2025.1.0-vrtl.2
+REMOTE=niri-la
+
+case "$REMOVE" in
+	niri-la)
+		REMOTE_DEV=develop
+		;;
+	buiso)
+		REMOTE_DEV=custom
+		;;
+	buiso)
+		REMOTE_DEV=resonite-master
+		;;
+	*)
+		echo "Unknown remote: $REMOTE"
+		exit 1
+		;;
+esac
+
+REMOTE_REPO="$(git remote get-url "$REMOTE")"
+REMOTE_REPO="${REMOTE_REPO%.git}"
+
+MERGE_BRANCH="vmimi-relay-timeline/forks/${REMOTE}"
+
+git fetch --all
+
+git branch -D "$MERGE_BRANCH" || true
+git switch -c "$MERGE_BRANCH" "$REMOTE/$REMOTE_DEV"
+
+git merge "$VERSION"
+
+while [ -f '.git/MERGE_HEAD' ]; do
+  printf "it looks there is merge conflict. please resolve conflict and commit merge with `git merge --continue`, and then input enter"
+  read -r ignored
+done
+
+git push -u anatawa12 HEAD
+
+echo "Open following link to continue on github"
+echo "${REMOTE_REPO}/compare/develop...anatawa12:misskey:vmimi-relay-timeline/forks/niri-la?expand=1&title=Merge%20${VERSION}"
+```
+
 ## Squish Mergeするフォークの場合
 
 対象サーバー
