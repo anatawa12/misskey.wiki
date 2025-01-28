@@ -29,7 +29,7 @@ case "$REMOVE" in
 	buiso)
 		REMOTE_DEV=custom
 		;;
-	buiso)
+	resonite)
 		REMOTE_DEV=resonite-master
 		;;
 	*)
