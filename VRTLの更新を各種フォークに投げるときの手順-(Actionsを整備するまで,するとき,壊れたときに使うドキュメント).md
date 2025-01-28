@@ -7,7 +7,7 @@
 - [Resonite.love](https://misskey.resonite.love/) ([source](https://github.com/resonite-love/misskey/tree/resonite-master)) (resonite, no changelog)
 
 1. 各種マージ済フォークの`develop`相当のコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
-2. `git merge anatawa12/vmimi-relay-timeline/generic`をする
+2. `git merge anatawa12/vmimi-relay-timeline/releases`をする
 3. (if needed) コンフリクト解消。バージョン名はupstreamに。
 3. (if needed) changelogの内容を転記
    この際、`fix`は`Fix`、`chore`/`feat`は`Enhance`で行う。なお順番は`Enhance`がさき`Fix`があと
