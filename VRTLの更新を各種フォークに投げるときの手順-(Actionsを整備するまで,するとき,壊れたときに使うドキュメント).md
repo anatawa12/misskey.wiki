@@ -53,7 +53,7 @@ git merge "$VERSION"
 sleep 1
 
 while [ -f '.git/MERGE_HEAD' ]; do
-  printf "it looks there is merge conflict. please resolve conflict and commit merge with `git merge --continue`, and then input enter"
+  printf 'it looks there is merge conflict. please resolve conflict and commit merge with `git merge --continue`, and then input enter'
   read -r ignored
 done
 
