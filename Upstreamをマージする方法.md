@@ -1,4 +1,7 @@
 1. `vmimi-relay-timeline/generic` をベースに `vmimi-relay-timeline/merge-$VERSION`ブランチを生やす
+   ```
+   git branch --no-track vmimi-relay-timeline/merge-2025.1.0 anatawa12/vmimi-relay-timeline/generic
+   ```
 2. upstream tagをマージ
 4. PRを作成
 5. CIが通ったのを確認して通常 merge
