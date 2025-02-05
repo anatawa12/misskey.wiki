@@ -9,6 +9,7 @@
 - [バーチャルケモミミ！](https://virtualkemomimi.net/) (めうる.みと共通)
 
 1. 各種マージ済フォークの`develop`相当のコミットに`vmimi-relay-timeline/forks/<fork-name>`ブランチを生やす
+   もし前のリリースがマージされてなかったらそれを流用するとコンフリクトが減ってお得
 2. `git merge anatawa12/vmimi-relay-timeline/releases`をする
 3. (if needed) コンフリクト解消。バージョン名はupstreamに。
 3. (if needed) changelogの内容を転記
