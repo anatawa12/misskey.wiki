@@ -1,7 +1,7 @@
 下にスクリプトがあります
 
 1. `vmimi-relay-timeline/releases` をベースに `vmimi-relay-timeline/merge-$VERSION`ブランチを生やす
-2. upstream tagをマージ
+2. upstream tagをマージ。バージョン番号はupstreamに追従
 4. PRを作成
 5. CIが通ったのを確認して通常 merge
 1. `vmimi-relay-timeline/releases`ベースに`release-$VERSION` ブランチ作成
