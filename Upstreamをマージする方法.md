@@ -16,12 +16,14 @@ update-vrtl.sh としてあると思う
 
 ```bash
 #!/bin/bash
-VERSION=XXXX.X.X
+VERSION=2025.2.0
 
 VRTL_VERSION="$VERSION-vrtl.1"
 
-git fetch upstream anatawa12
-git switch -c --no-track vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/releases
+false && {
+git fetch anatawa12
+git fetch anatawa12
+git switch --no-track -c vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/releases
 git merge $VERSION
 
 while [ -f '.git/MERGE_HEAD' ]; do
@@ -32,6 +34,8 @@ done
 git push -u anatawa12 vmimi-relay-timeline/merge-$VERSION
 echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/releases...anatawa12:misskey:vmimi-relay-timeline/merge-${VERSION}?expand=1&title=Merge%20${VERSION}"
 
+}
+
 BEFORE_PR_HASH="$(git rev-parse anatawa12/vmimi-relay-timeline/releases)"
 
 while [ "$BEFORE_PR_HASH" = "$(git rev-parse anatawa12/vmimi-relay-timeline/releases)" ]; do
@@ -40,7 +44,7 @@ while [ "$BEFORE_PR_HASH" = "$(git rev-parse anatawa12/vmimi-relay-timeline/rele
   git fetch anatawa12
 done
 
-git switch -c --no-track release-$VRTL_VERSION anatawa12/vmimi-relay-timeline/releases
+git switch --no-track -c release-$VRTL_VERSION anatawa12/vmimi-relay-timeline/releases
 
 # update version names
 sed -i.bak "s/\"$VERSION\"/\"$VRTL_VERSION\"/" package.json
@@ -67,7 +71,7 @@ read -r ignored
 git commit -m "Release $VRTL_VERSION"
 git push -u anatawa12 HEAD
 
-echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/releases...anatawa12:misskey:vmimi-relay-timeline/release-$VRTL_VERSION?expand=1&title=Release%20${VRTL_VERSION}"
+echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/releases...anatawa12:misskey:release-$VRTL_VERSION?expand=1&title=Release%20${VRTL_VERSION}"
 ```
 
 リリースや各フォークに投げる
