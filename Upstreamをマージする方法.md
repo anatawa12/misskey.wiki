@@ -21,7 +21,7 @@ VERSION=2025.2.0
 VRTL_VERSION="$VERSION-vrtl.1"
 
 git fetch anatawa12
-git fetch anatawa12
+git fetch upstream
 git switch --no-track -c vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/releases
 git merge $VERSION
 
@@ -84,6 +84,7 @@ git tag "v$VRTL_VERSION" anatawa12/vmimi-relay-timeline/releases
 git push anatawa12 "v$VRTL_VERSION"
 
 printf "Release %s is done\n" "$VRTL_VERSION"
+
 ```
 
 リリースや各フォークに投げる
