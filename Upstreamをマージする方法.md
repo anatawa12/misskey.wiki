@@ -34,7 +34,7 @@ echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline
 
 BEFORE_PR_HASH="$(git rev-parse anatawa12/vmimi-relay-timeline/releases)"
 
-while [ "$BEFORE_PR_HASH" = "$(git rev-parse anatawa12/vmimi-relay-timeline/releases)" ]; then
+while [ "$BEFORE_PR_HASH" = "$(git rev-parse anatawa12/vmimi-relay-timeline/releases)" ]; do
   printf 'Process Manual PR'
   read -r ignored
   git fetch anatawa12
