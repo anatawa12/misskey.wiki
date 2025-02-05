@@ -36,7 +36,8 @@ echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline
 BEFORE_PR_HASH="$(git rev-parse anatawa12/vmimi-relay-timeline/releases)"
 
 while [ "$BEFORE_PR_HASH" = "$(git rev-parse anatawa12/vmimi-relay-timeline/releases)" ]; do
-  printf 'Process Manual PR'
+  printf 'Manually Process PR Now and enter to continue'
+  printf "You have to MERGE the PR instead of SQUISH."
   read -r ignored
   git fetch anatawa12
 done
@@ -69,6 +70,20 @@ git commit -m "Release $VRTL_VERSION"
 git push -u anatawa12 HEAD
 
 echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/releases...anatawa12:misskey:release-$VRTL_VERSION?expand=1&title=Release%20${VRTL_VERSION}"
+
+BEFORE_PR_HASH="$(git rev-parse anatawa12/vmimi-relay-timeline/releases)"
+
+while [ "$BEFORE_PR_HASH" = "$(git rev-parse anatawa12/vmimi-relay-timeline/releases)" ]; do
+  printf 'Process Manual Release PR Now and enter to continue\n'
+  printf "You have to SQUISH the PR instead of MERGE."
+  read -r ignored
+  git fetch anatawa12
+done
+
+git tag "v$VRTL_VERSION" anatawa12/vmimi-relay-timeline/releases
+git push anatawa12 "v$VRTL_VERSION"
+
+printf "Release %s is done\n" "$VRTL_VERSION"
 ```
 
 リリースや各フォークに投げる
