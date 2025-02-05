@@ -51,8 +51,16 @@ MERGE_BRANCH="vmimi-relay-timeline/forks/${REMOTE}"
 
 git fetch --all
 
+
 git branch -D "$MERGE_BRANCH" || true
-git switch -c "$MERGE_BRANCH" "$REMOTE/$REMOTE_DEV"
+
+if [ -f "$(git rev-parse --git-dir)/refs/remotes/anatawa12/$MERGE_BRANCH" ]; then
+  echo "There is remote branch. reusing that"
+  git switch -c "$MERGE_BRANCH" "anatawa12/$MERGE_BRANCH"
+else
+  echo "There is no remote branch. creating from $REMOTE/$REMOTE_DEV"
+  git switch -c --no-track "$MERGE_BRANCH" "$REMOTE/$REMOTE_DEV"
+fi
 
 git merge "$VERSION"
 
