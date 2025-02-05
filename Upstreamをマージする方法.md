@@ -20,7 +20,6 @@ VERSION=2025.2.0
 
 VRTL_VERSION="$VERSION-vrtl.1"
 
-false && {
 git fetch anatawa12
 git fetch anatawa12
 git switch --no-track -c vmimi-relay-timeline/merge-$VERSION anatawa12/vmimi-relay-timeline/releases
@@ -33,8 +32,6 @@ done
 
 git push -u anatawa12 vmimi-relay-timeline/merge-$VERSION
 echo "PR Link: https://github.com/anatawa12/misskey/compare/vmimi-relay-timeline/releases...anatawa12:misskey:vmimi-relay-timeline/merge-${VERSION}?expand=1&title=Merge%20${VERSION}"
-
-}
 
 BEFORE_PR_HASH="$(git rev-parse anatawa12/vmimi-relay-timeline/releases)"
 
